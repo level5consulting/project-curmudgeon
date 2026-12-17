@@ -1,0 +1,18 @@
+# Keep private inputs and generated outputs outside this checkout.
+private/
+data/
+notes/
+runs/
+outputs/
+checkpoints/
+.env*
+*.jsonl
+*.parquet
+*.csv
+*.safetensors
+*.gguf
+*.pt
+*.bin
+.ipynb_checkpoints/
+__pycache__/
+.venv/
